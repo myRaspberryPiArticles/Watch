@@ -64,3 +64,11 @@ Today I did some minor work on the PCB and added some cool silkscreens to make i
 <img width="524" height="619" alt="Screenshot 2026-11-21 at 13 44 47" src="https://github.com/user-attachments/assets/df82fd14-9d9e-47a5-b909-696ef16f68ce" />
 
 **Total time spent: 1 hour**
+
+# November 30: Oscillator Refinement
+
+After receiving emails from PCBWay about my watch, they concluded that they do not have the correct oscillator, so I had to swap it out. After getting ideas from Gemini, I cam to the conclusion that I should use the SMD3225-4P package, with the oscillator itself being something very similar like the SG-310SCN. I than re formatted the BOM and Gerbers.zip, and then got back to PCBWay.
+
+<img width="366" height="247" alt="image" src="https://github.com/user-attachments/assets/8757f62a-4ec9-49d8-91e9-c09457730697" />
+
+**Total time spent: 2 hours**
