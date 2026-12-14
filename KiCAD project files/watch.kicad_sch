@@ -3551,14 +3551,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Oscillator:SG-3030CM"
+		(symbol "Oscillator:SG-8002CE"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Y"
-				(at -5.08 -6.35 0)
+				(at -5.08 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3568,7 +3571,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SG-3030CM"
+			(property "Value" "SG-8002CE"
 				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3579,8 +3582,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG3030CM"
-				(at 0 -8.89 0)
+			(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm"
+				(at 17.78 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3590,7 +3593,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-3030CM"
+			(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
 				(at -2.54 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3601,7 +3604,7 @@
 					)
 				)
 			)
-			(property "Description" "32.768kHz Crystal Oscillator (SPXO)"
+			(property "Description" "CMOS Clock Oscillator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3623,7 +3626,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Oscillator*SMD*SeikoEpson*SG3030CM*"
+			(property "ki_fp_filters" "Oscillator*SMD*SeikoEpson*SG8002CE*3.2x2.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3634,7 +3637,7 @@
 					)
 				)
 			)
-			(symbol "SG-3030CM_0_1"
+			(symbol "SG-8002CE_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -3648,8 +3651,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -0.635) (xy -1.27 -0.635) (xy -1.27 0.635) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 -0.635)
-						(xy 0 0.635) (xy 0.635 0.635) (xy 0.635 -0.635)
+						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
+						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -3660,11 +3663,11 @@
 					)
 				)
 			)
-			(symbol "SG-3030CM_1_1"
-				(pin power_in line
-					(at 2.54 7.62 270)
+			(symbol "SG-8002CE_1_1"
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "VIO"
+					(name "OE"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3716,7 +3719,7 @@
 					)
 				)
 				(pin power_in line
-					(at -2.54 7.62 270)
+					(at 0 7.62 270)
 					(length 2.54)
 					(name "Vcc"
 						(effects
@@ -4365,12 +4368,6 @@
 		(uuid "2bb4009c-232d-4506-88b8-669e4ca90a45")
 	)
 	(junction
-		(at 59.69 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3bc88b4c-d606-4359-86e7-69af31071ed1")
-	)
-	(junction
 		(at 355.6 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4419,6 +4416,12 @@
 		(uuid "8975b8c1-9cde-4f63-ab57-c93c77aff55b")
 	)
 	(junction
+		(at 60.96 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a7b2919-cb19-4515-89fe-fc2f9303b3de")
+	)
+	(junction
 		(at 355.6 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4449,10 +4452,10 @@
 		(uuid "cbe19f87-b5dd-485a-b6b7-9a60558c5fbc")
 	)
 	(junction
-		(at 62.23 157.48)
+		(at 60.96 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dee2e2dc-bedd-4a01-95ab-b978725d2061")
+		(uuid "ea0dfec5-2873-41b4-9a9e-be7211d8c287")
 	)
 	(junction
 		(at 184.15 163.83)
@@ -4489,6 +4492,10 @@
 	(no_connect
 		(at 295.91 100.33)
 		(uuid "03433bb2-d47d-4575-abb1-451fd6ecf3a9")
+	)
+	(no_connect
+		(at 77.47 128.27)
+		(uuid "13c40d26-cf68-4e30-a512-3616ea17d0b1")
 	)
 	(no_connect
 		(at 280.67 201.93)
@@ -4651,6 +4658,10 @@
 		(uuid "e1be9a0e-8ee1-4c2a-a99e-e4f6106f45ac")
 	)
 	(no_connect
+		(at 77.47 125.73)
+		(uuid "ecfb61d2-8626-431a-9014-bd7d0e9b724b")
+	)
+	(no_connect
 		(at 129.54 57.15)
 		(uuid "f2de0670-cdb2-4524-a632-a939dd8f0598")
 	)
@@ -4739,6 +4750,16 @@
 			(type default)
 		)
 		(uuid "06a56484-e10c-4383-a08e-8985531c736f")
+	)
+	(wire
+		(pts
+			(xy 53.34 147.32) (xy 53.34 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b20748-6df8-431c-81dd-bc8ed835c704")
 	)
 	(wire
 		(pts
@@ -5072,6 +5093,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 59.69) (xy 104.14 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3066fb13-8e62-41c3-b3cb-64e0e57d413b")
+	)
+	(wire
+		(pts
 			(xy 330.2 232.41) (xy 184.15 232.41)
 		)
 		(stroke
@@ -5142,16 +5173,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 148.59) (xy 73.66 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c149788-3ce1-4f28-9496-06f9a420eec3")
-	)
-	(wire
-		(pts
 			(xy 130.81 52.07) (xy 135.89 52.07)
 		)
 		(stroke
@@ -5172,7 +5193,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 139.7) (xy 59.69 140.97)
+			(xy 60.96 139.7) (xy 60.96 140.97)
 		)
 		(stroke
 			(width 0)
@@ -5272,7 +5293,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 156.21) (xy 62.23 157.48)
+			(xy 60.96 156.21) (xy 60.96 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5409,6 +5430,16 @@
 			(type default)
 		)
 		(uuid "5918c5e1-a449-481c-99ad-b02408ddfba1")
+	)
+	(wire
+		(pts
+			(xy 45.72 157.48) (xy 60.96 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "597d84b0-ce58-4879-9d94-7e6a1f03116c")
 	)
 	(wire
 		(pts
@@ -5652,6 +5683,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 148.59) (xy 73.66 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cb2ee69-ddb9-457c-88c2-8bdec1cf19ee")
+	)
+	(wire
+		(pts
 			(xy 184.15 162.56) (xy 184.15 163.83)
 		)
 		(stroke
@@ -5669,16 +5710,6 @@
 			(type default)
 		)
 		(uuid "7d62beb1-fa66-45b4-a5f1-807f3f66221a")
-	)
-	(wire
-		(pts
-			(xy 64.77 139.7) (xy 64.77 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eb4653c-dfe0-4e6a-b5ad-04d252f98c41")
 	)
 	(wire
 		(pts
@@ -6612,16 +6643,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 157.48) (xy 62.23 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcb7a5f5-929a-481e-83af-f403ad0a7026")
-	)
-	(wire
-		(pts
 			(xy 267.97 142.24) (xy 209.55 142.24)
 		)
 		(stroke
@@ -6772,7 +6793,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 140.97) (xy 59.69 140.97)
+			(xy 45.72 140.97) (xy 60.96 140.97)
 		)
 		(stroke
 			(width 0)
@@ -7122,7 +7143,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7502,10 +7523,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "146460aa-5bb1-4ec8-8e81-cfcf99dd8c83")
 		(property "Reference" "C3"
-			(at 49.53 147.3199 0)
+			(at 39.37 147.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7516,7 +7536,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 49.53 149.8599 0)
+			(at 37.338 149.352 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7754,7 +7774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7991,7 +8011,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8373,7 +8393,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8537,7 +8557,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,93 +8877,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Oscillator:SG-3030CM")
-		(at 62.23 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34cfb2d1-4093-4d34-8ee1-681129cab0f0")
-		(property "Reference" "Y1"
-			(at 71.12 150.622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SG-3030CM"
-			(at 80.518 152.908 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG3030CM"
-			(at 62.23 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-3030CM"
-			(at 59.69 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "32.768kHz Crystal Oscillator (SPXO)"
-			(at 62.23 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c95335d4-d566-4f94-8522-3061e36afb9c")
-		)
-		(pin "2"
-			(uuid "bc8bb3b0-2d9f-447f-9513-bbdd966b3168")
-		)
-		(pin "3"
-			(uuid "e773d2f5-6024-4167-9a3e-067c478254f7")
-		)
-		(pin "4"
-			(uuid "9e29ad78-2b3a-4f53-bc14-29da98c55105")
-		)
-		(instances
-			(project "watch"
-				(path "/9319eb5c-1f80-4077-8055-b4535acd1d47"
-					(reference "Y1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 273.05 138.43 90)
 		(unit 1)
@@ -8966,7 +8899,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9396,7 +9329,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9478,7 +9411,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9715,7 +9648,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10033,7 +9966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10067,6 +10000,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 273.05 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
 			(at 273.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10249,8 +10193,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Oscillator:SG-8002CE")
+		(at 60.96 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a2ec8d2-e270-4318-bcd1-2f8d5ae76c31")
+		(property "Reference" "Y2"
+			(at 68.072 153.162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "32.768kHz CMOS Oscillator"
+			(at 74.676 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm"
+			(at 78.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+			(at 58.42 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CMOS Clock Oscillator"
+			(at 60.96 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa6f7e4f-c70c-4da3-a67b-2845b6c234af")
+		)
+		(pin "2"
+			(uuid "7cee11f8-62d9-47bf-9177-8c2ff9968e4f")
+		)
+		(pin "3"
+			(uuid "8a2cdaa4-7241-44e6-94cd-abc64b2581bf")
+		)
+		(pin "4"
+			(uuid "78e886c2-a758-424c-8492-2f5be746f0bd")
+		)
+		(instances
+			(project "watch"
+				(path "/9319eb5c-1f80-4077-8055-b4535acd1d47"
+					(reference "Y2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 62.23 157.48 0)
+		(at 60.96 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10261,7 +10290,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b58933f-c1ed-4da3-b7dd-24a02147cf73")
 		(property "Reference" "#PWR037"
-			(at 62.23 163.83 0)
+			(at 60.96 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10272,7 +10301,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 62.23 162.56 0)
+			(at 60.96 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10282,7 +10311,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 157.48 0)
+			(at 60.96 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10293,7 +10322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 157.48 0)
+			(at 60.96 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10304,7 +10333,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 157.48 0)
+			(at 60.96 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10841,7 +10870,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11224,7 +11253,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +11314,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 64.77 139.7 0)
+		(at 53.34 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11296,7 +11325,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e8d55cd-0d23-4dc6-b615-071f3030a862")
 		(property "Reference" "#PWR036"
-			(at 64.77 143.51 0)
+			(at 53.34 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +11336,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 64.77 134.62 0)
+			(at 53.34 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11317,7 +11346,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 139.7 0)
+			(at 53.34 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11328,7 +11357,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 139.7 0)
+			(at 53.34 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11339,7 +11368,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 64.77 139.7 0)
+			(at 53.34 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11740,7 +11769,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11822,7 +11851,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11904,7 +11933,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,7 +12015,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12184,7 +12213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12612,7 +12641,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12694,7 +12723,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13056,7 +13085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13488,7 +13517,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13781,6 +13810,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 101.6 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bba3e847-ec33-421d-ad5f-c5a9525b92f1")
+		(property "Reference" "#PWR054"
+			(at 101.6 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4dd4cd4a-61cc-4768-8586-c6af6cfb6b41")
+		)
+		(instances
+			(project "watch"
+				(path "/9319eb5c-1f80-4077-8055-b4535acd1d47"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 273.05 148.59 90)
 		(unit 1)
@@ -13803,7 +13909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13962,7 +14068,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14730,7 +14836,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14890,7 +14996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14951,7 +15057,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 59.69 139.7 0)
+		(at 60.96 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14962,7 +15068,7 @@
 		(fields_autoplaced yes)
 		(uuid "df165e67-42f2-4950-b35b-885fd6df6363")
 		(property "Reference" "#PWR035"
-			(at 59.69 143.51 0)
+			(at 60.96 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14973,7 +15079,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 59.69 134.62 0)
+			(at 60.96 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14983,7 +15089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 139.7 0)
+			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14994,7 +15100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 139.7 0)
+			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15005,7 +15111,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 59.69 139.7 0)
+			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15370,7 +15476,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16335,7 +16441,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16417,7 +16523,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "1.2 kΩ"
 			(at 274.3199 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
