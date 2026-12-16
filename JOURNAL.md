@@ -72,3 +72,20 @@ After receiving emails from PCBWay about my watch, they concluded that they do n
 <img width="366" height="247" alt="image" src="https://github.com/user-attachments/assets/8757f62a-4ec9-49d8-91e9-c09457730697" />
 
 **Total time spent: 2 hours**
+
+# December 15: Bug checking and reset system
+
+Using AMP AI, and Kimi K3.1 Pro, I developed an artifact with some bugs it found, after cloning this GitHub. I then moved on to clearing up these bugs, with one of them being a major system implementation task. I had to make a power-on-reset system to make sure the displays always show 00:00 on startup instead of any arbitrary value. 
+
+After experimenting a lot with AI's plans of a POR_H generator with a reset node and whatnot, I decided to make a reset button that just pulls the rest pins on the CD4026s high when pressed. I simulated all of this in SimulIDE and tested it, seeing my method pass all tests of wrapping, counting, reseting and all functions working. I then put it into my schematic and started laying it out in the PCB editor as well, finishing by night. It is a clean design, and only uses 4 diodes, and a button - allowing me to keep it very compact on my watch PCB.
+
+<img width="541" height="435" alt="image" src="https://github.com/user-attachments/assets/cff5f564-e544-40c7-ac45-7fbe0835d8e6" />
+
+**Total time spent: 4 hours**
+
+
+# December 16: Ensuring no errors and producing new files
+
+Today I started my work by clearing up the DRC and ERC, to now the state of 0 errors and 0 warnings. I then made the necessary files like a BOM, placement files and update gerbers, to replace my old ones. I cleared up the files and pushed it all to the GitHub. I also updated the readme to include the new features.
+
+**Total time spent: 2 hours**
