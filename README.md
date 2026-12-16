@@ -10,6 +10,7 @@ An analog IC chip watch powered with a LiPo and outputs in digital time on segme
   <img src="https://github.com/user-attachments/assets/d7b965fe-22ab-45bd-89fd-215f70a9a9ff" width="220" alt="Screenshot 2026-11-21 at 13 25 24" />
   <img src="https://github.com/user-attachments/assets/0c972868-2f1c-442c-98f2-109ab41068ee" width="240" alt="Screenshot 2026-11-23 at 17 45 16" />
   <img src="https://github.com/user-attachments/assets/aab97d77-3123-49d0-a7dd-2a86989712fc" width="280" alt="Screenshot 2026-11-23 at 17 45 00" />
+  <img src="https://github.com/user-attachments/assets/644f3281-3cd6-4661-92b8-2a5526cb1867" width="280" alt="Screenshot 2026-12-16 at 13 15 05" />
 </p>
 
 ## What does is it do? 
@@ -31,9 +32,10 @@ The question we are all wondering. There is such a complex PCB and schematic we 
 
 4. And-gate wrap around (74HC08 IC that supplies quad 2 input and-gates for detecting certain segments)
 
+There is a button that you click to show the time, in order to save battery and allow the watch to turn off. There is also a second button that resets all the displays to 00:00 when needed, if you turn off the watch and need to set it at midnight.
 
 ## PCB and layout - _There is no greater optimism than ordering 500 boards without testing the prototype first._
-As seen in the picture, the PCB is quite busy, with their being 701 trace segments, 258 pads, 73 vias, and a total of 123 nets. All these components have to fit in a wristwatch size of 35x42mm, and there are over 30 resistors and capacitors. To fit them all with enough space for a copper zone to pour, and to fit traces, I had to move over some parts to the back, but this means I will have to get a more advanced way of manufacturing it.
+As seen in the picture, the PCB is quite busy, with their being 771 trace segments, 268 pads, 73 vias, and a total of 125 nets - while still maintaining the beautiful '0 unrouted', '0 errors', and '0 warnings'. All these components have to fit in a wristwatch size of 35x42mm, and there are over 30 resistors and capacitors. To fit them all with enough space for a copper zone to pour, and to fit traces, I had to move over some parts to the back, but this means I will have to get a more advanced way of manufacturing it.
 
 The way I was able to do this, with not much KiCAD experience was by logically splitting up the components, and wiring them one by one. this means I first made a display block with all the appropriate IC chips and resistors. After wiring them as needed, I then moved the m to a central position in the board to ensure there was enough space for the other components. then I fit in thew other timer units around where they could be inserted, before tracing them as well and then adding zones. I have two zones, on the back and front, for power and ground, and this meant I had to use many vias. To remove some random, useless copper zone islands, I had to use the 'do not fill' tool.
 
