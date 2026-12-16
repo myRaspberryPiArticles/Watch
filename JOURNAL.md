@@ -88,4 +88,7 @@ After experimenting a lot with AI's plans of a POR_H generator with a reset node
 
 Today I started my work by clearing up the DRC and ERC, to now the state of 0 errors and 0 warnings. I then made the necessary files like a BOM, placement files and update gerbers, to replace my old ones. I cleared up the files and pushed it all to the GitHub. I also updated the readme to include the new features.
 
+<img width="231" height="31" alt="image" src="https://github.com/user-attachments/assets/71fa9c9d-8cb5-4c98-8469-4960671b0c73" />
+lovely
+
 **Total time spent: 2 hours**
