@@ -11,6 +11,7 @@ An analog IC chip watch powered with a LiPo and outputs in digital time on segme
   <img src="https://github.com/user-attachments/assets/0c972868-2f1c-442c-98f2-109ab41068ee" width="240" alt="Screenshot 2026-11-23 at 17 45 16" />
   <img src="https://github.com/user-attachments/assets/aab97d77-3123-49d0-a7dd-2a86989712fc" width="280" alt="Screenshot 2026-11-23 at 17 45 00" />
   <img src="https://github.com/user-attachments/assets/644f3281-3cd6-4661-92b8-2a5526cb1867" width="280" alt="Screenshot 2026-12-16 at 13 15 05" />
+  <img src="https://github.com/user-attachments/assets/abe506bb-835a-4a60-9793-8de42e95bfc1" width="280" alt="Screenshot 2026-12-16 at 13 36 12" />
 </p>
 
 ## What does is it do? - _A thing is defined not by what it is called, but by what it does._
