@@ -1,7 +1,7 @@
 # Watch
 An analog IC chip watch powered with a LiPo and outputs in digital time on segment displays! Analog, or digital!? Thanks to Hackclub Forge and PCBWay for making this possible! Go check them out and make cool things like this as well! Here is more about it!:
 
-## Pictures - _a picture tells 1000 words_
+## Pictures - _A picture tells 1000 words._
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c7c05229-2e91-4b06-a030-21971276b2e8" width="220" alt="Screenshot 2026-11-21 at 13 44 47" />
   <img src="https://github.com/user-attachments/assets/652c222f-1a9c-45a7-8d18-9b70907ee796" width="220" alt="Screenshot 2026-11-21 at 13 40 49" />
@@ -13,15 +13,15 @@ An analog IC chip watch powered with a LiPo and outputs in digital time on segme
   <img src="https://github.com/user-attachments/assets/644f3281-3cd6-4661-92b8-2a5526cb1867" width="280" alt="Screenshot 2026-12-16 at 13 15 05" />
 </p>
 
-## What does is it do? 
+## What does is it do? - _A thing is defined not by what it is called, but by what it does._
 This watch is my V1 of a fully analog circuit, and by far the most complex PCB I have made. The aim is for it to be able to keep track of time precisely and then output it to four 7-segment displays, for the user to see when they have clicked the show time button. Usually, a watch would show the time constantly, but because  of battery constraints, I had to adapt to make it only show when the user wanted it to be seen. The 7-segment displays automatically wrap around after hitting 23:59, as it is the 24 hour clock's largest possible time. All the details will be explained in the 'How does it work' section.
 
-## Why did I build it?
+## Why did I build it? - _At first they will ask you why you're doing it. Later they'll ask you how you did it._
 This specific project has a far fetched origin story, but the gist is that I wanted to do something with a 555 Timer after seeing a normal wristwatch, then comparing it with my smart watch, then thinking what is in the middle of the two - whether the thing I should make should be analog, or digital. 
 
 After reasoning around with Gemini for a bit, I realised I would unfortunately have to use something closer to an oscillator rather than a 555 Timer as I hoped. In this chat, I also figured out how some of the other stuff would work, which brings us to our next section for those interested.
 
-## How does it work? - _@techy people, this is for you_
+## How does it work? - _@techy people, this is for you._
 The question we are all wondering. There is such a complex PCB and schematic we have seen in the photos, and now we at least know what it is - but how does it work? The simple answer can be broken into some few blocks and sections of the hardware, that eventually make the watch work. The blocks go as such:
 
 1. Timer block (SG-3030CM gives a 32.768kHz pulse, then a 2^14 divider gets it down to 2Hz, then another divider to 1Hz) ---> 
@@ -49,7 +49,7 @@ If you want a more chronological timeline of how I built this, check out my JOUR
 | Button | [AliExpress](https://www.aliexpress.com/item/1005012840797368.html?spm=a2g0o.productlist.main.5.443a124ch89hrB&algo_pvid=1b1f1828-bc73-4d8e-ac3d-791ba3cc20e5&algo_exp_id=1b1f1828-bc73-4d8e-ac3d-791ba3cc20e5-4&pdp_ext_f=%7B%22order%22%3A%225%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21GBP%212.21%212.07%21%21%212.81%212.63%21%400b0fe08917954597643931705e0eb7%2112000059495813788%21sea%21UK%216074049085%21X%211%210%21n_tag%3A-29919%3Bd%3A1f3ba004%3Bm03_new_user%3A-29895&curPageLogUid=LAaXCNjWhGwG&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012840797368%7C_p_origin_prod%3A) | ￡2.07 |
 | JST port | [AliExpress](https://www.aliexpress.com/item/1005012356614470.html?spm=a2g0o.productlist.main.25.1ce37d798pSBfy&algo_pvid=5d2b104a-103d-42cd-820e-ac5102c88d9c&algo_exp_id=5d2b104a-103d-42cd-820e-ac5102c88d9c-24&pdp_ext_f=%7B%22order%22%3A%2265%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21GBP%211.31%211.21%21%21%2111.12%2110.23%21%400b5e1a3817954605730502025e0f96%2112000058175092939%21sea%21UK%216074049085%21X%211%210%21n_tag%3A-29919%3Bd%3A1f3ba004%3Bm03_new_user%3A-29895&curPageLogUid=Xan4gW2oVw1H&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012356614470%7C_p_origin_prod%3A) | ￡1.21 |
 
-## Reviewer's note - _Bold of me to read the footnotes before understanding the title_
+## Reviewer's note - _Bold of me to read the footnotes before understanding the title._
 For the funding of this project, I have reached out to PCB way for there kind sponsorship programme, so the only parts that will need to be funded by Hackclub are the battery, button, case? (maybe), and finally the displays themselves.
 
 Thank you to Hackclub Forge for helping bring this project to life!
