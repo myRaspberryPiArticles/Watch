@@ -25,7 +25,7 @@ After reasoning around with Gemini for a bit, I realised I would unfortunately h
 ## How does it work? - _@techy people, this is for you._
 The question we are all wondering. There is such a complex PCB and schematic we have seen in the photos, and now we at least know what it is - but how does it work? The simple answer can be broken into some few blocks and sections of the hardware, that eventually make the watch work. The blocks go as such:
 
-1. Timer block (SG-3030CM gives a 32.768kHz pulse, then a 2^14 divider gets it down to 2Hz, then another divider to 1Hz) ---> 
+1. Timer block (ECS-327KE-TR gives a 32.768kHz pulse, then a 2^14 divider gets it down to 2Hz, then another divider to 1Hz) ---> 
 
 2. Second to minute pulse block (two carry counter ICs that make the pulse 1/16Hz to input over to the display) ---> 
 
