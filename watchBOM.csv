@@ -1,0 +1,12 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C2";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";2;"10nF";;;
+2;"C3, C4, C5";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";3;"100nF";;;
+3;"D1, D2, D3, D4";"D_0603_1608Metric";4;"CD0603-B0240R";;;
+4;"R1, R2";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"10k";;;
+5;"R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";28;"1.2 kΩ";;;
+6;"U1";"TSSOP-16_4.4x5mm_P0.65mm";1;"CD4060BPWR";;;
+7;"U2, U3";"TSSOP-16_4.4x5mm_P0.65mm";2;"CD4017BPWR";;;
+8;"U4";"TSSOP-14_4.4x5mm_P0.65mm";1;"CD4013BPWR";;;
+9;"U7";"TSSOP-14_4.4x5mm_P0.65mm";1;"CD4081BPWR";;;
+10;"U9, U10, U12, U14";"TSSOP-16_4.4x5mm_P0.65mm";4;"CD4026BPWR";;;
+11;"Y2";"Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm";1;"32.768kHz CMOS Oscillator";;;
