@@ -31,7 +31,7 @@ The question we are all wondering. There is such a complex PCB and schematic we 
 
 3. Display block (CD4026s that output to super small 0.2" segment displays) ---> 
 
-4. And-gate wrap around (74HC08 IC that supplies quad 2 input and-gates for detecting certain segments)
+4. And-gate wrap around (CD4081 IC that supplies quad 2 input and-gates for detecting certain segments)
 
 There is a button that you click to show the time, in order to save battery and allow the watch to turn off. There is also a second button that resets all the displays to 00:00 when needed, if you turn off the watch and need to set it at midnight.
 
