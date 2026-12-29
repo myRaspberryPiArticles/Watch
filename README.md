@@ -27,7 +27,7 @@ The question we are all wondering. There is such a complex PCB and schematic we 
 
 1. Timer block (ECS-327KE-TR gives a 32.768kHz pulse, then a 2^14 divider gets it down to 2Hz, then another divider to 1Hz) ---> 
 
-2. Second to minute pulse block (two carry counter ICs that make the pulse 1/16Hz to input over to the display) ---> 
+2. Second to minute pulse block (two carry counter ICs that make the pulse 1/60Hz to input over to the display) ---> 
 
 3. Display block (CD4026s that output to super small 0.2" segment displays) ---> 
 
